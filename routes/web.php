@@ -9,4 +9,9 @@ Route::get('/register', [FormController::class, 'register']);
 Route::post('/greeting', [HomeController::class, 'welcome']);
 
 
+Route::get('/',function (){
+
+return 'Selamat Datang';
+})
+
 ?>
